@@ -1,6 +1,8 @@
-* {
-	border: 2px solid red;
-	font-family: Roboto, sans-serif;
+button {
+	background-color: #3882F6;
+	color: #F9FAF8;
+	padding: 8px 16px;
+	border-radius: 10%;
 }
 
 /* hero section */
@@ -44,19 +46,11 @@ li {
 	font-size: 48px;
 	color: #F9FaF8;
 	font-weight: 900;
-	margin:
 }
 
 .secondary-text {
 	font-size: 18px;
 	color: #E5E7EB;
-}
-
-button {
-	background-color: #3882F6;
-	color: #F9FAF8;
-	padding: 8px 16px;
-	border-radius: 10%;
 }
 
 .hero-left,
@@ -78,3 +72,71 @@ button {
 }
 
 /* Random Info */
+.random-section {
+	text-align: center;
+}
+
+.image-outline {
+	border: 5px solid blue;
+	border-radius: 15px;
+	width: 100px;
+	height: 100px;
+}
+
+.deck {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.info-text {
+	font-size: 36px;
+	color: #1F2937;
+	font-weight: 900;
+}
+
+/* quote section */
+.quote {
+	background-color: #E5E7EB;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	padding: 5%;
+}
+
+blockquote {
+	color: #1F2937;
+	font-size: 36px;
+	font-weight: 300;
+	padding: 5% 20%;
+}
+
+.quote p {
+	padding: 0 15%;
+}
+
+/* call to action */
+.call_to_action {
+	background-color: #3882F6;
+	display: flex;
+	margin: 5% 10%;
+	padding: 15px;
+	justify-content: center;
+	align-items: center;
+}
+
+/* footer */
+footer {
+	background-color: #1F2937;
+	color: #E5E7EB;
+	size: 18px;
+	text-align: center;
+	padding: 10px;
+}
